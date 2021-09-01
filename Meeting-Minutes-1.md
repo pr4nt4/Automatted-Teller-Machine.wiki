@@ -9,3 +9,7 @@
 # **Decisions**
 * Python decided as the language standard
 * Django is selected as framework
+
+# **Actions**
+* Create Trello Board
+* Create GitHub Repository
