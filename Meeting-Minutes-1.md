@@ -14,3 +14,5 @@
 # **Actions**
 * Create Trello Board
 * Create GitHub Repository
+* Research about coding standard
+* Selection of Documentation tool
