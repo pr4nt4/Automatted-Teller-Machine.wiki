@@ -9,6 +9,7 @@
 # **Decisions**
 * Python decided as the language standard
 * Django is selected as framework
+* Sphinx is selected as documentation tool
 
 # **Actions**
 * Create Trello Board
