@@ -1,3 +1,3 @@
 **Decisions**
-* Python decided as the language selected
+* Python decided as the language standard
 * Django is selected as framework
