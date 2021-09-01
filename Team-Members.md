@@ -1,15 +1,28 @@
 # Details
 **Pranta Biswas**
 * Email: prantabiswas333@gmail.com
-* Linkedin: [Pranta Biswas](link de)
+* Linkedin: link de
 
 **Taima Rahman Mim**
 * Email: taimarh@gmail.com
 * Linkedin: [Taima Rahman](linkedin.com/in/taima-rahman-96b9151a9)
+
+**Sabrina Subah Nisa**
+* Email: @gmail.com
+
+**Lamia Habib**
+* Email: @gmail.com
+
+**Jannatul Ferdous Esha**
+* Email: @gmail.com
+
+**Md. Mehedi Hasan Ridoy**
+* Email: @gmail.com
+
 # Short Name
 * Pranta Biswas - PB 
-* Taima Rahman - TR
+* Taima Rahman Mim - TR
+* Sabrina Subah Nisa - SS
 * Lamia Habib - LB
-* Sabrina Subah - SS
-* Jannatul Ferdous - JF 
-* MD. Mehedi Hasan - MM
+* Jannatul Ferdous Esha - JF 
+* MD. Mehedi Hasan Ridoy - MR
