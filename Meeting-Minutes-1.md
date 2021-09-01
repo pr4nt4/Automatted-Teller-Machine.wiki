@@ -6,6 +6,6 @@
 
 **End Time:** 8.45pm
 
-**Decisions**
+# **Decisions**
 * Python decided as the language standard
 * Django is selected as framework
