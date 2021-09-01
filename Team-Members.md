@@ -1,9 +1,9 @@
 # Details
-**Pranta Biswas **
+**Pranta Biswas**
 * Email: prantabiswas333@gmail.com
 * Linkedin: [Pranta Biswas](link de)
 
-**Taima Rahman Mim **
+**Taima Rahman Mim**
 * Email: taimarh@gmail.com
 * Linkedin: [Taima Rahman](linkedin.com/in/taima-rahman-96b9151a9)
 # Short Name
