@@ -8,10 +8,10 @@ Variable name should in lower case. For multiple word variable the should in “
 
 **Example:**
 
-price_of_tea_in_china\
+price_of_tea_in_dhaka\
 my_name\
 for Boolean type variable start with “is/has/have”. (if it’s not necessary then you can use general naming convention).\
-Examples is_student = True
+Examples is_user = True
 
 ## Constants Name:
 
@@ -29,7 +29,7 @@ Method name should in lower case. For multiple word variable the should in “**
 **Example:**
 
 def my_function():\
-….print("Hello from a function")
+….print("Hello from function")
 
 ## Package and Module Names:
 
@@ -42,7 +42,7 @@ Class names should normally use the **Pascal Casing** convention.
 **Example:**
 
 class MyClass:\
-….x = 5
+….x = 10
 
 ## Exception Names:
 
