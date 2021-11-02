@@ -8,7 +8,7 @@
 * Linkedin: [Taima Rahman](linkedin.com/in/taima-rahman-96b9151a9)
 
 **Sabrina Subah Nisa**
-* Email: @gmail.com
+* Email: sabrina.nisa43@gmail.com
 
 **Lamia Habib**
 * Email: @gmail.com
