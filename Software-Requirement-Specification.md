@@ -1,1 +1,1 @@
-scsdc
+# Software Requirement Specification for Automated Teller Machine
