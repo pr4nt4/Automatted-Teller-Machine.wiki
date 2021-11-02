@@ -23,6 +23,6 @@
 * Pranta Biswas - PB 
 * Taima Rahman Mim - TR
 * Sabrina Subah Nisa - SS
-* Lamia Habib - LB
+* Lamia Habib - LH
 * Jannatul Ferdous Esha - JF 
 * MD. Mehedi Hasan Ridoy - MR
