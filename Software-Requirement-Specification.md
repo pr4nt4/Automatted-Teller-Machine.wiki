@@ -280,7 +280,7 @@ The primary objective is to produce quality software. As the quality of a piece 
 * Must be sealed to the floor to prevent any kind of theft
 * There must be a guard just outside the booth for manpower security
  
-## 5.3 Security Requirements
+### 5.3 Security Requirements
 * The system shall be compatible with AIMS security standards.
 * The system shall have two levels of security i.e. ATM card and pin verification both authenticated.
 * Users are advised to change their PIN on first use.
@@ -293,7 +293,7 @@ be hacked.
 * There shall be a security camera installed near the ATM.
 * There shall be a secured cash vault with a combination locking system.
 * The product cabinet cover shall be manufactured using Fiber glass for security purposes.
-## 5.4 Software Quality Attributes
+### 5.4 Software Quality Attributes
 * Easy to learn usage for an ordinary person i.e. within 10 minutes.
 * Easy to understand operation from an engineering perspective i.e. one week.
 * The system will be down for 30 minutes in each 24-hour cycle.
