@@ -8,9 +8,9 @@ Variable name should in lower case. For multiple word variable the should in “
 
 **Example:**
 
-price_of_tea_in_china
-my_name
-for Boolean type variable start with “is/has/have”. (if it’s not necessary then you can use general naming convention).
+price_of_tea_in_china\
+my_name\
+for Boolean type variable start with “is/has/have”. (if it’s not necessary then you can use general naming convention).\
 Examples is_student = True
 
 ## Constants Name:
@@ -19,7 +19,7 @@ Constants are usually defined on a module level and written in all capital lette
 
 **Example:**
 
-MAX_OVERFLOW
+MAX_OVERFLOW\
 TOTAL 
 
 ## Method Name:
@@ -28,7 +28,7 @@ Method name should in lower case. For multiple word variable the should in “**
 
 **Example:**
 
-def my_function():
+def my_function():\
 ….print("Hello from a function")
 
 ## Package and Module Names:
@@ -41,7 +41,7 @@ Class names should normally use the **Pascal Casing** convention.
 
 **Example:**
 
-class MyClass:
+class MyClass:\
 ….x = 5
 
 ## Exception Names:
@@ -54,7 +54,7 @@ Use 4 spaces per indentation level.
 
 **Example:**
 
-if (this_is_one_thing and
-….that_is_another_thing):
+if (this_is_one_thing and\
+….that_is_another_thing):\
 ….do_something() 
 
