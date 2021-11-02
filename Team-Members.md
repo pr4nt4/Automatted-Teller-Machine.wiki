@@ -11,7 +11,7 @@
 * Email: sabrina.nisa43@gmail.com
 
 **Lamia Habib**
-* Email: @gmail.com
+* Email: lamiahabib0123@gmail.com
 
 **Jannatul Ferdous Esha**
 * Email: @gmail.com
