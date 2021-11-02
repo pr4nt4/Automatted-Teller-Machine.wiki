@@ -8,7 +8,7 @@ Variable name should in lower case. For multiple word variable the should in “
 
 **Example:**
 
-price_of_tea_in_dhaka\
+price_of_sugar_in_dhaka\
 my_name\
 for Boolean type variable start with “is/has/have”. (if it’s not necessary then you can use general naming convention).\
 Examples is_user = True
