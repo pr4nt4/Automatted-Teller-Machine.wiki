@@ -87,7 +87,7 @@ The hardware, software and technology maintained following operating environment
 
 ### 2.5 User Environment
 | Particulars | Client System | Server System |  
-| --- | | --- | | --- | 
+| :---         |     :---:      |          ---: | 
 | Operating system | Windows2000prof/Linux | Linux |
 | Processor | Pentium 4, 1.2GHz | Pentium 4, 2GHz |
 | Hard Disk | 40GB | 100GB |
@@ -114,6 +114,194 @@ The major constraints that the project has are as follows:-
 10. The database used should be Oracle7.0.
 11. There shall be a printer installed with the machine to provide the user with the printed statement of the transaction.
 12. For voice interactions, speakers should also be there to accompany the machine.
+
+### 2.7 Assumptions and Dependencies
+The requirements stated in the SRS could be affected by the following factors:
+* One major dependency that the project might face is the changes when the bank policies changes regarding different services. That time the system needs to be updated with the same immediately. A delay in doing the same will result to tremendous loss to the bank.
+* Another constraint relating to the operating environment is that we are specific to Oracle Database.
+* The project could be largely affected if some amount is withdrawn from the user’s account from the bank at the same time when someone is accessing that account through the ATM machine. Such a condition shall be taken care of.
+
+# Chapter 3
+## 3. External Interface Requirements
+### 3.1 User Interface Requirements: 
+The interface provided to the user should be a very user-friendly one and it should provide an optional interactive help for each of the service listed. The user should experience the following sequence of events –
+1.	A login screen is provided in the beginning for entering the required username/pin no. and account number. 
+2.	An unsuccessful login leads to a reattempt (maximum three) screen for again entering the same information. The successful login leads to a screen displaying a list of supported languages from which a user can select anyone.
+3.	In case of administrator, a screen will be shown having options to reboot system, shut down system, block system, disable any service.
+4.	In case of reboot/ shut down, a screen is displayed to confirm the user’s will to reboot and also allow the user to take any backup if needed.
+5.	In case of blocking system, a screen is provided asking for the card no. By entering the card no of a particular user, system access can be blocked for him.
+6.	Administrator is also provided with a screen that enables him to block any service provided to the user by entering the name of the service or by selecting it from the list displayed.
+7.	After the login, a screen with a number of options is then shown to the user. It contains all the options along with their brief description to enable the user to understand their functioning and select the proper option.
+8.	A screen will be provided for user to check his account balance.
+9.	A screen will be provided that displays the location of all other ATMs of same bank elsewhere in the city.
+10.	A screen will be provided for the user to perform various transactions in his account.
+
+**The following reports will be generated after each session dealt with in the machine –**
+1.	The login time and logout time along with the user’s pin no and account number is registered in the bank’s database.
+2.	The ATM’s branch ID through which the session is established is also noted down in the bank’s database.
+3.	Various changes in the user’s account after the transactions, if any, arereported in the database.
+4.	A printed statement is generated for the user displaying all the transactions he performed.
+ 
+
+**Other various user interface requirements that need to be fulfilled are as follows-**
+1.	The display screen shall be of 10" VGA color type.
+2.	The display screen shall have 256 color resolution.
+3.	The display screen shall also support touch screen facility.
+4.	The speakers shall support Yamaha codecs.
+5.	The keypad shall consist of 16 tactile keys.
+6.	There shall be 8 tactile function keys.
+7.	The keyboard will be weather resistant.
+8.	The transaction receipt shall be 3.1" × 6".
+9.	The statement receipt shall be 4.2" × 12".
+10.	The deposit envelopes shall be 9" long and 4" wide.
+
+### 3.2 Hardware interfaces:
+There are various hardware components with which the machine is required to interact. Various hardware interface requirements that need to be fulfilled for successful functioning of the software are as follows-
+1. The ATM power supply shall have a 10/220 V AC manual switch.
+2. The ATM card should have the following physical dimensions-
+o Width –             85.47mm-85.72mm
+o Height -             53.92mm-54.03mm
+o Thickness -       0.76mm-0.08mm
+3. The card reader shall be a magnetic stripe reader
+4. The card reader shall have Smart card option.
+5. The slot for a card in the card reader may include an extra indentation for the embossed area of the card. In effect it acts as a polarization key and may be used to aid the correct insertion orientation of the card. This is an additional characteristic to the magnetic field sensor which operates off the magnetic stripe and is used to open a mechanical gate on devices such as ATMs.
+6. There shall be a 40column dot matrix receipt printer.
+7. There shall be a 40column dot matrix statement printer.
+8. The receipt dispenser shall be a maximum of 4" width and 0.5" thickness.
+9. The statement dispenser shall be a maximum of 5" width and 0.5" thickness.
+10. The envelope depository shall be a maximum of 4.5" width, 10" length and 0.5" thickness.
+11. Screen resolution of at least 800X600-required for proper and complete viewing of screens.              	Higher resolution would not be a problem.
+### 3.3 Software interfaces:
+In order to perform various different functions, this software needs to interact with various other software. Software requirements at the end user are:
+Operation systems
+•	Windows XP
+•	Windows 7, 8 etc.
+### 3.4 Communication protocols and interfaces:
+The machine needs to communicate with the main branch for each session for various functions such as login verification, account access etc. so the following are the various communication interface requirements that are needed to be fulfilled in order to run the software successfully-
+1.	The system will employ dial-up POS with the central server for low cost communication.
+2.	The communication protocol used shall be TCP/IP.
+3.	Protocol used for data transfer shall be File Transfer Protocol. (FTP)
+
+# Chapter 4
+## 4. System Features: 
+An automated teller machine (ATM) is an electronic banking outlet that allows customers to complete basic transactions without the aid of a branch representative or teller. Anyone with a credit card or debit card can access cash at most ATMs. When a new person wants to register himself, he needs to first go through from all important documents. The system keeps track of all this information of that person in the centralized database. This database can be maintained and managed by the admin. Then a person can login into the system.
+The following list offers a brief outline and description of the main features and functionalities of the ATM software system.
+
+### 4.1 Authentication:
+#### 4.1.1 Description and priority
+The ATM provides access to the banking system services. In order for a customer to
+perform a transaction with the bank the system needs to validate the user through
+their user credentials- a unique account number and pin.
+This feature is of high priority since it is the starting point of the user access the
+system.
+#### 4.1.2 Action/Result The response/stimulus for different class of users are
+o	Welcome- welcome message
+o	Please enter your account number: user login credential
+o	Enter your pin: user login credentials
+#### 4.1.3 Functional Requirements
+The banking system provides services to a large number of users. The system should
+identify individual users of the banking system by the account number and account
+pin.
+* Input: Account Number, Account PIN
+* Output: Main Menu
+### 4.2 Banking transactions
+#### 4.2.1 Description and priority
+The utility is executable from the main menu displayed numbered options. It enables various users to request balance enquiry, perform withdrawals and carryout deposits.
+#### 4.2.2 Action/Result
+The response/stimulus for the different classes of users are:
+1. Balance enquiry option: the screen displays the user's account balance
+2. Withdrawal Option: The screen displays a menu containing standard withdrawal amounts: $20 (option 1), $40 (option 2), $60 (option 3), $100 (option 4) and $200 (option 5). The menu also contains an option to allow the user to cancel the transaction (option 6).
+3. Deposit feature: The user enters a deposit amount or 0
+#### 4.2.3 Functional Requirements
+The system should be able to perform banking transactions from the main menu that the user selects at the ATM.
+* Input: Main Menu Option
+* Output: Executed Banking transaction
+ 
+### 4.3 Verify withdrawals and deposits
+#### 4.3.1 Description and priority
+This feature enables users not to overdraw their accounts and update their accounts when deposits have been carried out. If the user makes a balance inquiry, the screen displays the user's account balance.
+#### 4.3.2 Action/Result
+If withdrawn amount chosen is greater than users account balance: the screen should display this to the user If the withdrawn amount is acceptable: The ATM proceeds to the next withdrawal step If the user deposits an envelope.The amount is add to the users bank balance but not available for withdrawal until physical verified
+Functional requirement
+The system should be able to verify the withdrawals and deposits.
+* Input: withdrawal or deposit
+* Output: ATM proceeds to the next step of transaction or displays message of failure to proceed to the next step.
+### 4.4 User exit interface
+#### 4.4.1 Description and priority
+The feature enables the user to exit the system and to display the welcome message for the next
+user.
+#### 4.4.2 Action/Result
+Exit the system (option 4): thank you message, then display the welcome message for the next user
+#### 4.4.3 Functional requirement
+The system should log out the user to control access the users bank account
+* Input: exit the system (option 4).
+* Output: thank you message, then display the welcome message for the next user.
+ 
+### 4.5 Security Breach Prevention
+#### 4.5.1 Description and priority
+When any kind of external attack or physical devices placed in card slots to capture information from swiped cards, the atm machine stops all the transactions as soon as possible and sends an emergency signal to the server. 
+#### 4.5.2 Action/Result
+Security Bridge stops all the transactions and send an emergency message to the server , and the action is taken as soon as possible.
+#### 4.5.3 Functional requirement
+The system should log out the user to control access the users bank account
+* Input: Account Number, Account PIN
+* Output: Emergency shut down 
+### 4.6 ATM Error 
+#### 4.6.1 Description and priority
+In case the money is stuck in the ATM, it is reported to the bank or card issuer immediately. If the customer inform the bank, the server then take suitable steps to give money back to the customer. And ,If the ATM do not have enough money for transaction then an emergency message is sent to the server and stops all the transaction.
+#### 4.6.2 Action/Result
+As soon as the customer give the response to the server , then the server give the money back in the account of the customer which was unable to get by the customer. And if the ATM has balance shortage then money is sent to the ATM by the bank.
+#### 4.6.3 Functional requirement
+The system should log out the user to control access the users bank account
+* Input: withdrawal or deposit
+* Output: Insufficient balance or error message 
+
+# Chapter 5
+## 5. Other Nonfunctional Requirements
+### 5.1 Performance Requirements
+#### 5.1.1 Capacity
+* The ATM shall provide customers a 24-hour service.
+#### 5.1.2 Dynamic requirements
+* The card verification time must not exceed 0.8 sec. under normal server workload and 1 sec. under peak server workload.
+* The pin number verification time must not exceed 0.3 sec. under normal server workload and 0.5 sec. under peak server workload.
+* Account balance display time must not exceed 2 sec. under normal server workload and 3 sec. under peak server workload.
+* Account balance transfer time must not exceed 3 sec. under normal server workload and 4 sec. under peak server workload.
+* Cash withdrawal transaction time must not exceed 4 sec. under normal server workload and 5 sec. under peak server workload.
+* Deposit transaction time after insertion of the deposit envelope must not exceed 5 sec. under normal server workload and 6 sec. under peak server workload.
+* Receipt printing time after must not exceed 3 sec. under normal server and peak server workload.
+* Touch screen and button response time must not exceed 5000ms.
+* Credit card advance time must not exceed 6 sec. under normal traffic and server and peak traffic and server workload.
+#### 5.1.3 Quality 
+The primary objective is to produce quality software. As the quality of a piece of software is difficult to measure quantitatively, the following guidelines will be used when judging the quality of the software: 
+* Consistency – All code will be consistent with respect to the style. (This is implied when adhering to the standard).
+* Test cases – All functionality will be thoroughly tested.
+### 5.2 Safety Requirements
+* Must be safe in physical aspect, say in a booth
+* Must be sealed to the floor to prevent any kind of theft
+* There must be a guard just outside the booth for manpower security
+ 
+## 5.3 Security Requirements
+* The system shall be compatible with AIMS security standards.
+* The system shall have two levels of security i.e. ATM card and pin verification both authenticated.
+* Users are advised to change their PIN on first use.
+* Users are advised not to tell their PIN to anyone.
+* The password shall be 5-12 characters long.
+* Passwords shall not contain name of customers as they are easy to
+be hacked.
+* Passwords can contain digit, hyphen and underscore.
+* User should be provided with only three attempts for login failing which his card needs to be blocked.
+* There shall be a security camera installed near the ATM.
+* There shall be a secured cash vault with a combination locking system.
+* The product cabinet cover shall be manufactured using Fiber glass for security purposes.
+## 5.4 Software Quality Attributes
+* Easy to learn usage for an ordinary person i.e. within 10 minutes.
+* Easy to understand operation from an engineering perspective i.e. one week.
+* The system will be down for 30 minutes in each 24-hour cycle.
+* System can be easily integrating with bank system.
+* Software can be installed on a number of ATMs without affecting current operation status.
+* Easy to troubleshoot and maintain in case system fails abruptly.
+
+
 
 
 
