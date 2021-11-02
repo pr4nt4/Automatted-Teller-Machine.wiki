@@ -1,4 +1,6 @@
 **Frequently Occured Term Glossary**
+| Terms | Explanation |
+| --- | --- |
 | AIMS | ATM Information Management System. |
 | ATM | An unattended electronic machine in a public spot, associated with an information framework and related gear and actuated by a bank client to acquire money withdrawals and other financial administrations. |
 | Braille |An arrangement of composing and printing for dazzle or outwardly hundred People, in which fluctuated courses of action of raised dots 			representing letters and numerals are recognized by touch. |
