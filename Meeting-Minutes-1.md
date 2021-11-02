@@ -1,6 +1,6 @@
 **Date/Location:** 28-Aug-2021, Discord
 
-**Attendees:** Pranta Biswas (PB), Taima Rahman Mim (TR), Lamia Habib (LB), Sabrina Subah Nisa (SS), Jannatul Ferdous Esha (JF), MD. Mehedi Hasan Ridoy (MR)
+**Attendees:** Pranta Biswas (PB), Taima Rahman Mim (TR), Lamia Habib (LH), Sabrina Subah Nisa (SS), Jannatul Ferdous Esha (JF), MD. Mehedi Hasan Ridoy (MR)
 
 **Start Time:** 8.15pm
 
