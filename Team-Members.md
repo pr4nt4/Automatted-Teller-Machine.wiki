@@ -1,7 +1,6 @@
 # Details
 **Pranta Biswas**
 * Email: prantabiswas333@gmail.com
-* Linkedin: link de
 
 **Taima Rahman Mim**
 * Email: taimarh@gmail.com
@@ -14,10 +13,10 @@
 * Email: lamiahabib0123@gmail.com
 
 **Jannatul Ferdous Esha**
-* Email: @gmail.com
+* Email: jannatul.ferdous.esha11235@gmail.com
 
 **Md. Mehedi Hasan Ridoy**
-* Email: @gmail.com
+* Email: mehedihassanrid@gmail.com
 
 # Short Name
 * Pranta Biswas - PB 
